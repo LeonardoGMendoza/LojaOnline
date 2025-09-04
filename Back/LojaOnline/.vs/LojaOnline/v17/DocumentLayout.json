@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\back\\lojaonline\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|solutionrelative:controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\back\\lojaonline\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\back\\lojaonline\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\back\\lojaonline\\lojaonline.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F8253C1-638B-4228-8E06-87FF529E035C}|LojaOnline.csproj|solutionrelative:lojaonline.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutoByIdQuery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Interfaces\\IProdutoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\UpdateProdutoCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Common\\Result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\DTOs\\ApiResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Repositories\\ProdutoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Data\\pplicationDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\LojaOnline.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutosQuery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\LojaOnline.Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\ProdutoEletronico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\Produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Tests\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T01:40:25.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T00:34:32.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetProdutoByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutoByIdQuery.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutoByIdQuery.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutoByIdQuery.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutoByIdQuery.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T00:33:09.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Interfaces\\IProdutoRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:46:56.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwB4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:40:33.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateProdutoCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\UpdateProdutoCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\UpdateProdutoCommandHandler.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\UpdateProdutoCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\UpdateProdutoCommandHandler.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:37:12.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VenderProdutoCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommandHandler.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommandHandler.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:27:16.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VenderProdutoCommand.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommand.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommand.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Commands\\VenderProdutoCommand.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:26:56.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LojaOnline.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\LojaOnline.csproj",
+              "RelativeDocumentMoniker": "LojaOnline.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline\\LojaOnline.csproj",
+              "RelativeToolTip": "LojaOnline.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T21:29:50.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Common\\Result.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Common\\Result.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T18:52:34.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\DTOs\\ApiResponse.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T18:34:37.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:30:11.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Data\\pplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Data\\pplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Data\\pplicationDbContext.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Data\\pplicationDbContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:29:10.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LojaOnline.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\LojaOnline.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\LojaOnline.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\LojaOnline.Infrastructure.csproj",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\LojaOnline.Infrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T17:28:37.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetProdutosQuery.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutosQuery.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutosQuery.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutosQuery.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Queries\\GetProdutosQuery.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:28:03.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LojaOnline.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\LojaOnline.Application.csproj",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\LojaOnline.Application.csproj",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\LojaOnline.Application.csproj",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\LojaOnline.Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T17:27:35.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProdutoEletronico.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\ProdutoEletronico.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Entities\\ProdutoEletronico.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\ProdutoEletronico.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Entities\\ProdutoEletronico.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:24:54.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Entities\\Produto.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:23:58.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Tests\\Class1.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Tests\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:20:40.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Infrastructure\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:19:44.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Domain\\Class1.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Domain\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:18:50.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\LojaOnline.Application\\Class1.cs",
+              "RelativeToolTip": "..\\..\\01_Fundamentais\\LojaOnline.Application\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:34:22.683Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 131,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1107,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

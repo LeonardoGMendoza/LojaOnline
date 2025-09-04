@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jcalpQ40d1c=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\Back\\LojaOnline.Domain\\LojaOnline.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LEONARDO\\.nuget\\packages\\system.linq.dynamic.core\\1.6.7\\system.linq.dynamic.core.1.6.7.nupkg.sha512"
+  ],
+  "logs": []
+}

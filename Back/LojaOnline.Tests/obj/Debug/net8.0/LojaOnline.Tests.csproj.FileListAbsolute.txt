@@ -1,0 +1,12 @@
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\bin\Debug\net8.0\LojaOnline.Tests.deps.json
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\bin\Debug\net8.0\LojaOnline.Tests.dll
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\bin\Debug\net8.0\LojaOnline.Tests.pdb
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.AssemblyInfoInputs.cache
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.AssemblyInfo.cs
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.csproj.CoreCompileInputs.cache
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.sourcelink.json
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.dll
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\refint\LojaOnline.Tests.dll
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\LojaOnline.Tests.pdb
+C:\Users\LEONARDO\Documents\AtividadesPOO\01_Fundamentais\LojaOnline.Tests\obj\Debug\net8.0\ref\LojaOnline.Tests.dll
